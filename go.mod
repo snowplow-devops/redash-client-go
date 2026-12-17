@@ -1,3 +1,4 @@
+// Deprecated: Snowplow no longer uses or maintains this client, and the repository is being archived.
 module github.com/snowplow-devops/redash-client-go
 
 go 1.26

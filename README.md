@@ -1,6 +1,11 @@
 # Redash API Client #
 [![Actions Status][actions-image]][actions] [![Release][release-image]][releases] [![License][license-image]][license]
 
+> [!IMPORTANT]
+> **This repository is being archived.** Snowplow no longer uses this client, so we have stopped maintaining it. Once archived, the repository will be read-only and we won't be able to respond to issues or pull requests.
+>
+> The code and existing releases will stay available under the Apache 2.0 license, and you are welcome to fork the project if you'd like to continue working on it. Thank you to everyone who has used it or contributed.
+
 ## Overview ##
 
 A Simple API client library for interacting with Redash written in Go.
